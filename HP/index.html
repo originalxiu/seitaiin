@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>とも整体院 | あなたと『とも』に</title>
+  <meta name="description" content="とも整体院公式ホームページ。心と体にやさしい整体で、仕事や子育てを頑張るあなたに寄り添います。">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- Google Fonts 最適化 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="icon" href="img/favicon.png" type="image/png">
+
+  <!-- 共通CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header id="header"></header>
+
+<div class="slideshow-container">
+  <div class="slide fade img1 active">
+    <img src="img/image1.jpg" alt="働く女性">
+    <div class="caption">
+      <h1 class="main-copy">あなたと『とも』に</h1>
+      <p class="sub-copy">心と体に寄り添う整体院</p>
+    </div>
+  </div>
+  <div class="slide fade img9">
+    <img src="img/image9.jpg" alt="子育て中の女性">
+    <div class="caption">
+      <h1 class="main-copy">子育てを頑張るあなたへ</h1>
+      <p class="sub-copy">ほっとするひとときを届けます</p>
+    </div>
+  </div>
+  <div class="slide fade img3">
+    <img src="img/image3.jpg" alt="整体施術">
+    <div class="caption">
+      <h1 class="main-copy">心と体を、やさしく整える</h1>
+      <p class="sub-copy">リラックスできる空間でサポート</p>
+    </div>
+  </div>
+  <div class="slide fade img4">
+    <img src="img/image4.jpg" alt="リラックス空間">
+    <div class="caption">
+      <h1 class="main-copy">癒しの時間をあなたに</h1>
+      <p class="sub-copy">毎日に、やさしいリズムを</p>
+    </div>
+  </div>
+</div>
+
+<div class="content">
+<section>
+  <h3>
+    <a href="about.html"> <img src="img/leaf.png" alt="葉っぱアイコン" class="leaf-icon">当院について</a>
+  </h3>
+  <p>仕事や子育てをがんばるあなたに、心と体に寄り添う整体で、笑顔の日々をサポートします。</p>
+</section>
+
+<section>
+  <h3>
+    <a href="menu.html"><img src="img/leaf.png" alt="葉っぱアイコン" class="leaf-icon">施術メニュー</a>
+  </h3>
+  <p>整体コース、骨盤矯正、リラクゼーション整体など、ご希望に合わせた施術をご提案しています。</p>
+</section>
+
+<section>
+  <h3>
+   <a href="https://lin.ee/HRtfSmD" target="_blank"><img src="img/leaf.png" alt="葉っぱアイコン" class="leaf-icon">お問い合わせ</a>
+  </h3>
+  <p>ご予約・ご相談はお気軽にご連絡ください。</p>
+</section>
+</div>
+
+<footer id="footer"></footer>
+
+<!-- 共通スクリプト -->
+<script src="script.js"></script>
+
+<!-- スライドショー動作 -->
+<script>
+let slideIndex = 0;
+const slides = document.querySelectorAll('.slide');
+
+function showSlides() {
+  slides.forEach(slide => slide.classList.remove('active'));
+  slideIndex++;
+  if (slideIndex > slides.length) { slideIndex = 1; }
+  slides[slideIndex - 1].classList.add('active');
+  setTimeout(showSlides, 5000);
+}
+
+document.addEventListener('DOMContentLoaded', showSlides);
+</script>
+
+</body>
+</html>
